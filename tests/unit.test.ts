@@ -12,8 +12,13 @@ import {
   validateInvitationCode,
   verifyPassword,
 } from '../src/lib/admission';
+import {
+  signAnalyticsSessionToken,
+  verifyAnalyticsSessionToken,
+} from '../src/lib/analytics-auth';
 import { LIVE_WEDULAB_SLUGS, WEDULAB_LABS, WEDULAB_SUBJECTS } from '../src/lib/labs-catalog';
 import { prisma } from '../src/lib/prisma';
+import { checkRateLimit, resetRateLimits } from '../src/lib/rate-limit';
 
 async function cleanupTestEntities(emailPrefix: string) {
   await prisma.auditLog.deleteMany({
@@ -62,11 +67,24 @@ async function runUnitTests() {
   }
   console.log('✓ 1. All 34 live lab catalog metadata and local JS/3D bundles verified');
 
-  // 2. Verify Password Hashing
+  // 2. Verify Password Hashing, Analytics HMAC Session Tokens & Rate Limiting
   const hash = hashPassword('StrongPass!2026');
   assert.ok(verifyPassword('StrongPass!2026', hash), 'Valid password should verify');
   assert.ok(!verifyPassword('WrongPass!2026', hash), 'Invalid password should fail');
-  console.log('✓ 2. Password scrypt hashing and timing-safe verification passed');
+
+  const validToken = signAnalyticsSessionToken(3600);
+  assert.ok(verifyAnalyticsSessionToken(validToken), 'Valid HMAC analytics token should verify');
+  assert.ok(!verifyAnalyticsSessionToken('authenticated'), 'Unsigned literal cookie must be rejected');
+  assert.ok(!verifyAnalyticsSessionToken(`${validToken}tampered`), 'Tampered HMAC token must be rejected');
+  const expiredToken = signAnalyticsSessionToken(-10);
+  assert.ok(!verifyAnalyticsSessionToken(expiredToken), 'Expired HMAC token must be rejected');
+
+  resetRateLimits();
+  assert.equal(checkRateLimit('test-ip', 2, 60_000).allowed, true);
+  assert.equal(checkRateLimit('test-ip', 2, 60_000).allowed, true);
+  assert.equal(checkRateLimit('test-ip', 2, 60_000).allowed, false);
+  resetRateLimits();
+  console.log('✓ 2. Password scrypt hashing, HMAC-SHA256 analytics session token, and rate limiting passed');
 
   const testPrefix = `unit-test-${Date.now()}`;
   const adminEmail = `${testPrefix}-admin@wedulab.local`;

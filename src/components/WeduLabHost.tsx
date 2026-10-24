@@ -20,13 +20,17 @@ export function WeduLabHost({ routeKey }: { routeKey: string }) {
       document.head.appendChild(link);
     }
 
+    const handlePopState = () => {
+      if (typeof window.__mountWeduLab === 'function') {
+        window.__mountWeduLab();
+      }
+    };
+    window.addEventListener('popstate', handlePopState);
+
     // Load or re-mount the WeduLab SPA bundle into #root
     if (typeof window.__mountWeduLab === 'function') {
       window.__mountWeduLab();
-      return;
-    }
-
-    if (!document.getElementById('wedulab-core-js')) {
+    } else if (!document.getElementById('wedulab-core-js')) {
       const script = document.createElement('script');
       script.id = 'wedulab-core-js';
       script.type = 'module';
@@ -39,6 +43,25 @@ export function WeduLabHost({ routeKey }: { routeKey: string }) {
       };
       document.body.appendChild(script);
     }
+
+    return () => {
+      window.removeEventListener('popstate', handlePopState);
+      const rEl = document.getElementById('root') as
+        | (HTMLElement & { _wlRoot?: { unmount: () => void } })
+        | null;
+      if (rEl && rEl._wlRoot) {
+        try {
+          rEl._wlRoot.unmount();
+        } catch {}
+        delete rEl._wlRoot;
+      }
+      document.body.style.overflow = '';
+      // Remove route-specific Vite stylesheets when unmounting so styles don't leak into platform pages
+      const dynamicLinks = document.querySelectorAll(
+        'link[rel="stylesheet"][href^="/assets/"]:not([href="/assets/index-DSYFP3J2.css"])'
+      );
+      dynamicLinks.forEach((lnk) => lnk.parentNode?.removeChild(lnk));
+    };
   }, [routeKey]);
 
   return <div id="root" className="min-h-screen w-full" />;

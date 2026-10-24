@@ -10,12 +10,18 @@ services:
       - "5432:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U wedulab -d wedulab"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
 
   wedulab:
     build: .
     restart: unless-stopped
     depends_on:
-      - postgres
+      postgres:
+        condition: service_healthy
     ports:
       - "3000:3000"
     environment:
@@ -25,6 +31,11 @@ services:
       NEXTAUTH_URL: http://localhost:3000
       NEXTAUTH_SECRET: wedu_prod_9f8a7b6c5d4e3f2a1b0c9d8e7f6a5b4c3d2e1f0a9b8c7d6e
       REGISTRATION_MODE: INVITE_ONLY
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:3000/api/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
 
 volumes:
   pgdata:

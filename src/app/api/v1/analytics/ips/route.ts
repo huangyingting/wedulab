@@ -10,11 +10,25 @@ export async function GET(req: NextRequest) {
 
   const page = Math.max(1, Number(req.nextUrl.searchParams.get('page') || 1));
   const size = Math.min(100, Math.max(1, Number(req.nextUrl.searchParams.get('size') || 20)));
+  const sort = (req.nextUrl.searchParams.get('sort') || 'pv').trim();
   const q = (req.nextUrl.searchParams.get('q') || '').trim().toLowerCase();
+  const from = req.nextUrl.searchParams.get('from');
+  const to = req.nextUrl.searchParams.get('to');
+
+  const where =
+    from && to
+      ? {
+          createdAt: {
+            gte: new Date(`${from}T00:00:00+08:00`),
+            lte: new Date(`${to}T23:59:59.999+08:00`),
+          },
+        }
+      : undefined;
 
   const events = await prisma.analyticsEvent.findMany({
+    where,
     orderBy: { createdAt: 'desc' },
-    take: 2000,
+    take: 5000,
   });
 
   const ipMap = new Map<
@@ -71,8 +85,18 @@ export async function GET(req: NextRequest) {
         item.ip.toLowerCase().includes(q) ||
         item.country.toLowerCase().includes(q) ||
         item.region.toLowerCase().includes(q) ||
-        item.isp.toLowerCase().includes(q)
+        item.city.toLowerCase().includes(q) ||
+        item.isp.toLowerCase().includes(q) ||
+        item.asn_organization.toLowerCase().includes(q)
     );
+  }
+
+  if (sort === 'uv') {
+    items.sort((a, b) => b.uv - a.uv || b.pv - a.pv || b.last_seen - a.last_seen);
+  } else if (sort === 'recent') {
+    items.sort((a, b) => b.last_seen - a.last_seen || b.pv - a.pv);
+  } else {
+    items.sort((a, b) => b.pv - a.pv || b.uv - a.uv || b.last_seen - a.last_seen);
   }
 
   const total = items.length;

@@ -2,10 +2,15 @@ node_modules/
 .next/
 out/
 dist/
+.cred
+.cred*
 .env
+.env.local
+.env.*.local
 prisma/*.db
 prisma/*.db-journal
 prisma/*.db-wal
 prisma/*.db-shm
 *.tsbuildinfo
 next-env.d.ts
+

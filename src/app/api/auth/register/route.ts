@@ -1,8 +1,19 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { redeemInvitationAndRegister } from '@/lib/admission';
+import { checkRateLimit } from '@/lib/rate-limit';
 
 export async function POST(req: NextRequest) {
   try {
+    const ipAddress =
+      req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() || '127.0.0.1';
+    const rl = checkRateLimit(`register:${ipAddress}`, 20, 60_000);
+    if (!rl.allowed) {
+      return NextResponse.json(
+        { error: '注册请求过于频繁，请稍后再试。' },
+        { status: 429, headers: { 'Retry-After': String(rl.retryAfterSeconds) } }
+      );
+    }
+
     const body = await req.json();
     const code = String(body.code || '').trim();
     const email = String(body.email || '').trim();
@@ -16,8 +27,6 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    const ipAddress =
-      req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() || '127.0.0.1';
     const userAgent = req.headers.get('user-agent') || undefined;
 
     const user = await redeemInvitationAndRegister({

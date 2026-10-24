@@ -62,7 +62,7 @@ export function PlatformDock({ labSlug, labName }: PlatformDockProps) {
   return (
     <div
       data-testid="platform-dock"
-      className="fixed bottom-4 left-4 z-[9990] flex flex-col items-start gap-2 font-sans"
+      className="fixed right-28 bottom-3 z-[9990] flex flex-col items-end gap-2 font-sans max-sm:right-4 max-sm:bottom-14"
     >
       {drawerOpen && labSlug && user && (
         <div className="w-80 rounded-2xl border border-slate-200/90 bg-white/95 p-4 shadow-xl backdrop-blur-md">
