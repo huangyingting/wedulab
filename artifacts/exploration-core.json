@@ -1,0 +1,46 @@
+{
+  "exploredAt": "2026-10-24T12:26:30.289Z",
+  "baseUrl": "https://wedulab.com",
+  "pages": {
+    "home": {
+      "title": "WeduLab Teaching Toolkit",
+      "filterChips": [
+        "All34",
+        "Physics8",
+        "Chemistry7",
+        "Biology6",
+        "Mathematics6",
+        "Geography5",
+        "History2"
+      ]
+    }
+  },
+  "scenarios": [
+    {
+      "name": "Expand all 34 labs on Home",
+      "status": "passed",
+      "cardsCount": 35
+    },
+    {
+      "name": "Changelog modal open and close",
+      "status": "passed"
+    },
+    {
+      "name": "Feedback dialog open & <5 chars validation error",
+      "status": "passed"
+    },
+    {
+      "name": "Switch language to English (?lang=en)",
+      "status": "passed",
+      "title": "WeduLab Teaching Toolkit"
+    },
+    {
+      "name": "Admin analytics unauthorized login rejection",
+      "status": "passed"
+    },
+    {
+      "name": "Non-existent lab route error boundary / 404",
+      "status": "passed"
+    }
+  ]
+}

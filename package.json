@@ -1,0 +1,53 @@
+{
+  "name": "wedulab-platform",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "prisma generate && next build --webpack",
+    "start": "next start",
+    "typecheck": "next typegen && tsc --noEmit",
+    "lint": "npm run typecheck",
+    "db:push": "prisma db push",
+    "db:setup": "prisma generate && prisma db push",
+    "db:migrate": "prisma migrate deploy",
+    "db:generate:postgres": "prisma generate --schema=prisma/schema.postgres.prisma",
+    "db:migrate:postgres": "prisma migrate deploy --schema=prisma/schema.postgres.prisma",
+    "bootstrap:admin": "node --env-file-if-exists=.env --import tsx scripts/bootstrap-admin.ts",
+    "test:unit": "node --env-file-if-exists=.env --import tsx --test tests/unit.test.ts",
+    "test:e2e": "node --env-file-if-exists=.env --import tsx --test tests/e2e.test.ts",
+    "test": "npm run test:unit && npm run test:e2e"
+  },
+  "dependencies": {
+    "@auth/prisma-adapter": "^2.11.3",
+    "@prisma/adapter-better-sqlite3": "^7.10.1",
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "^7.10.1",
+    "better-sqlite3": "^12.11.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.24.0",
+    "next": "^16.4.2",
+    "next-auth": "^4.24.15",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwind-merge": "^3.6.0",
+    "three": "^0.174.0",
+    "zustand": "^5.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.5",
+    "@types/react-dom": "^19.0.3",
+    "@types/three": "^0.174.0",
+    "autoprefixer": "^10.4.20",
+    "playwright": "^1.48.2",
+    "postcss": "^8.4.47",
+    "prisma": "^7.10.1",
+    "tailwindcss": "^3.4.14",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

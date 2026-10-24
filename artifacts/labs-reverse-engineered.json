@@ -1,0 +1,3712 @@
+[
+  {
+    "index": 1,
+    "slug": "volt",
+    "route": "/labs/volt",
+    "subject": "physics",
+    "name": "VoltLab",
+    "screenshot": "screenshots/labs/01-volt.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "VoltLab Circuit Lab",
+    "headings": [
+      "VOLTLAB",
+      "Circuit basics Explore Ohm's Law – ×",
+      "experimentLibrary",
+      "operateguide",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "pause",
+      "single step",
+      "Reset time and component status",
+      "Experimental library",
+      "Undo Ctrl+Z",
+      "Redo Ctrl+Y",
+      "repair",
+      "Export circuit JSON",
+      "Import JSON",
+      "Copy share link",
+      "Clear the lab bench",
+      "Operation guide",
+      "property",
+      "–",
+      "×",
+      "Circuit diagram",
+      "wire",
+      "Adapt to view (F)",
+      "Oscilloscope",
+      "data logging",
+      "Circuit parameter table",
+      "Collapse/Expand",
+      "freeze",
+      "clear channel",
+      "record a group",
+      "CSV",
+      "Clear",
+      "Report an issue",
+      "Submit feedback"
+    ],
+    "inputsCount": 14,
+    "inputs": [
+      {
+        "tag": "select",
+        "type": "",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "file",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 37,
+    "canvases": [
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 22,
+        "height": 11
+      },
+      {
+        "width": 229,
+        "height": 145
+      },
+      {
+        "width": 229,
+        "height": 145
+      },
+      {
+        "width": 75,
+        "height": 48
+      },
+      {
+        "width": 158,
+        "height": 49
+      },
+      {
+        "width": 300,
+        "height": 150
+      }
+    ],
+    "svgsCount": 30,
+    "entryBundle": "Page-CCOZf-gp.js",
+    "entrySizeBytes": 198024,
+    "jsChunks": [
+      "Page-CCOZf-gp.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "OutputPass-BatT9Phn.js",
+      "RoomEnvironment-B5ZGeJfJ.js",
+      "RoundedBoxGeometry-BAi4Xi_u.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [],
+    "binaryDatasets": []
+  },
+  {
+    "index": 2,
+    "slug": "motion",
+    "route": "/labs/motion",
+    "subject": "physics",
+    "name": "MotionLab",
+    "screenshot": "screenshots/labs/02-motion.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Motion & Force · MotionLab",
+    "headings": [
+      "MOTIONLAB Motion & Force Lab",
+      "Paper tape & v-t graph",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Previous topic (←)",
+      "Next topic (→)",
+      "Sound effects",
+      "View",
+      "Big screen",
+      "Full screen (F)",
+      "01 Paper tape & v-t graph Ticker tape",
+      "02 Measuring speed with photogates Photogates",
+      "03 Free fall Free fall",
+      "04 Newton's second law a = F / m",
+      "05 Sliding friction Sliding friction",
+      "06 Inclines & resolving forces Inclined plane",
+      "07 Apparent weight gain & loss Apparent weight",
+      "08 Conservation of mechanical energy Energy",
+      "09 Conservation of momentum Collisions",
+      "10 Free lab Sandbox",
+      "Tape",
+      "v-t",
+      "x-t",
+      "Replay",
+      "CSV",
+      "Collapse / expand data dock",
+      "Start Space",
+      "Reset (⌫)",
+      "Force diagram",
+      "Strobe images",
+      "1×",
+      "¼×",
+      "⅒×",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 4,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 1,
+    "canvases": [
+      {
+        "width": 216,
+        "height": 143
+      }
+    ],
+    "svgsCount": 14,
+    "entryBundle": "Page-VqNMCRya.js",
+    "entrySizeBytes": 98877,
+    "jsChunks": [
+      "Page-VqNMCRya.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "OutputPass-BatT9Phn.js",
+      "RoundedBoxGeometry-BAi4Xi_u.js",
+      "charts-BaNqBodc.js",
+      "textures-CyhX4iXQ.js",
+      "classroom-DZbhOgYV.js",
+      "interact-CuRVK5nc.js",
+      "theme-Cs3E-7um.js",
+      "court-BMCCvysm.js",
+      "GTAOPass-CllSc1fu.js",
+      "common-CuRu0ByS.js",
+      "parts-DHFkcWjB.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [
+      "brick_arm-DDvpmo14.webp",
+      "brick_diff-i5vIAy53.webp",
+      "brick_nor-ClN8w5CO.webp",
+      "deck_arm-D9FAkBuX.webp",
+      "deck_diff-BL88OImr.webp",
+      "deck_nor-tcgnoe5e.webp",
+      "gravel_arm-YrbNQPZE.webp",
+      "gravel_diff-Dme8vZuS.webp",
+      "gravel_nor-c2-TseGf.webp",
+      "greybrick_arm-D0mmrPR2.webp",
+      "greybrick_diff-W5U28xtB.webp",
+      "greybrick_nor-BcvDhFDK.webp",
+      "paint_arm-BtvMA06a.webp",
+      "paint_diff-RYyGtI7R.webp",
+      "paint_nor-DgERPfRh.webp",
+      "paving_arm-BijyS-0R.webp",
+      "paving_diff-1chW_-7t.webp",
+      "paving_nor-BEvuXQ0z.webp",
+      "plank_arm-CztMy41m.webp",
+      "plank_diff-DPUnSb0W.webp",
+      "plank_nor-BoGKkjWD.webp",
+      "plaster_arm-Cfb11IhU.webp",
+      "plaster_diff-8YryIgkR.webp",
+      "plaster_nor-yIOEeYtP.webp",
+      "plywood_arm-DX2W7hCk.webp",
+      "plywood_diff-hlQjzcZn.webp",
+      "plywood_nor-DiJsFBQy.webp",
+      "roof_arm-BVNVepAl.webp",
+      "roof_diff-D8gURMyk.webp",
+      "roof_nor-C0ncP7EH.webp",
+      "sky_court-BKHrsJQE.webp",
+      "sky_court-BLHJ2ADI.hdr",
+      "sky_site-C35ymwQp.hdr",
+      "sky_site-Co0CA3Qo.webp",
+      "slab_arm-OyJUI_RU.webp",
+      "slab_diff-Bzxi6irn.webp",
+      "slab_nor-D2MZT0BN.webp",
+      "stone_arm-BtbxRslK.webp",
+      "stone_diff-BY4WyVGQ.webp",
+      "stone_nor-C3pKNtms.webp",
+      "timber_arm-B4nRhU3W.webp",
+      "timber_diff-DKgHT6BQ.webp",
+      "timber_nor-Car--EPG.webp",
+      "wall_arm-Tlafsur7.webp",
+      "wall_diff-CNpUUuOJ.webp",
+      "wall_nor-BRpb-23f.webp"
+    ],
+    "binaryDatasets": []
+  },
+  {
+    "index": 3,
+    "slug": "machine",
+    "route": "/labs/machine",
+    "subject": "physics",
+    "name": "MachineLab",
+    "screenshot": "screenshots/labs/03-machine.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Simple Machines · MachineLab",
+    "headings": [
+      "Law of the lever",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Big screen",
+      "Quality first",
+      "↺ Redo the experiment",
+      "Forces",
+      "Arms & distances",
+      "Labels",
+      "01 Lever",
+      "02 Categories",
+      "03 Pulley",
+      "04 Block and tackle",
+      "05 Inclined plane",
+      "06 Wheel and axle",
+      "07 Efficiency",
+      "08 Application",
+      "09 Quiz",
+      "‹",
+      "01 / 09",
+      "›",
+      "Notes",
+      "01Law of the leverLEVER · F₁L₁ = F₂L₂",
+      "02Classes of leversCLASSES OF LEVERS",
+      "03Fixed and movable pulleysFIXED & MOVABLE PULLEY",
+      "04Block and tackleBLOCK AND TACKLE · F = G / n",
+      "05Inclined planeINCLINED PLANE",
+      "06Wheel and axleWHEEL AND AXLE · F R = G r",
+      "07Mechanical efficiencyEFFICIENCY · η = W_useful / W_total",
+      "08Machines in daily lifeTOWER CRANE · WELL SWEEP",
+      "09In-class testingQUIZ",
+      "Clear",
+      "Hide / show measurements (])",
+      "Pull steadily once",
+      "Record data",
+      "Put it back",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 2,
+    "inputs": [
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 1,
+    "canvases": [
+      {
+        "width": 360,
+        "height": 225
+      }
+    ],
+    "svgsCount": 3,
+    "entryBundle": "Page-DyMs-Cnq.js",
+    "entrySizeBytes": 97786,
+    "jsChunks": [
+      "Page-DyMs-Cnq.js",
+      "GTAOPass-CllSc1fu.js",
+      "OutputPass-BatT9Phn.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "classroom-DZbhOgYV.js",
+      "common-CuRu0ByS.js",
+      "court-BMCCvysm.js",
+      "interact-CuRVK5nc.js",
+      "parts-DHFkcWjB.js"
+    ],
+    "cssChunks": [
+      "LanguageSwitcher-G8ZoNuu-.css",
+      "index-DSYFP3J2.css"
+    ],
+    "modelsGlb": [],
+    "textures": [
+      "brick_arm-DDvpmo14.webp",
+      "brick_diff-i5vIAy53.webp",
+      "brick_nor-ClN8w5CO.webp",
+      "deck_arm-D9FAkBuX.webp",
+      "deck_diff-BL88OImr.webp",
+      "deck_nor-tcgnoe5e.webp",
+      "gravel_arm-YrbNQPZE.webp",
+      "gravel_diff-Dme8vZuS.webp",
+      "gravel_nor-c2-TseGf.webp",
+      "greybrick_arm-D0mmrPR2.webp",
+      "greybrick_diff-W5U28xtB.webp",
+      "greybrick_nor-BcvDhFDK.webp",
+      "paint_arm-BtvMA06a.webp",
+      "paint_diff-RYyGtI7R.webp",
+      "paint_nor-DgERPfRh.webp",
+      "paving_arm-BijyS-0R.webp",
+      "paving_diff-1chW_-7t.webp",
+      "paving_nor-BEvuXQ0z.webp",
+      "plank_arm-CztMy41m.webp",
+      "plank_diff-DPUnSb0W.webp",
+      "plank_nor-BoGKkjWD.webp",
+      "plaster_arm-Cfb11IhU.webp",
+      "plaster_diff-8YryIgkR.webp",
+      "plaster_nor-yIOEeYtP.webp",
+      "plywood_arm-DX2W7hCk.webp",
+      "plywood_diff-hlQjzcZn.webp",
+      "plywood_nor-DiJsFBQy.webp",
+      "roof_arm-BVNVepAl.webp",
+      "roof_diff-D8gURMyk.webp",
+      "roof_nor-C0ncP7EH.webp",
+      "sky_court-BKHrsJQE.webp",
+      "sky_court-BLHJ2ADI.hdr",
+      "sky_site-C35ymwQp.hdr",
+      "sky_site-Co0CA3Qo.webp",
+      "slab_arm-OyJUI_RU.webp",
+      "slab_diff-Bzxi6irn.webp",
+      "slab_nor-D2MZT0BN.webp",
+      "stone_arm-BtbxRslK.webp",
+      "stone_diff-BY4WyVGQ.webp",
+      "stone_nor-C3pKNtms.webp",
+      "timber_arm-B4nRhU3W.webp",
+      "timber_diff-DKgHT6BQ.webp",
+      "timber_nor-Car--EPG.webp",
+      "wall_arm-Tlafsur7.webp",
+      "wall_diff-CNpUUuOJ.webp",
+      "wall_nor-BRpb-23f.webp"
+    ],
+    "binaryDatasets": []
+  },
+  {
+    "index": 4,
+    "slug": "float",
+    "route": "/labs/float",
+    "subject": "physics",
+    "name": "FloatLab",
+    "screenshot": "screenshots/labs/04-float.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Pressure & Buoyancy · FloatLab",
+    "headings": [
+      "Liquid pressure and depth",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Big screen",
+      "Quality first",
+      "↺ Redo the experiment",
+      "Forces",
+      "Sizes & water levels",
+      "Labels",
+      "01 Depth",
+      "02 Ship lock",
+      "03 Cause",
+      "04 Weighing",
+      "05 Archimedes",
+      "06 Submarine",
+      "07 Ship",
+      "08 Hydrometer",
+      "09 Quiz",
+      "‹",
+      "01 / 09",
+      "›",
+      "Notes",
+      "01Liquid pressure and depthPRESSURE · p = ρgh",
+      "02Communicating vessels: the ship lockCOMMUNICATING VESSELS",
+      "03Why things floatWHY THINGS FLOAT · PRESSURE DIFFERENCE",
+      "04Measuring buoyancy by weighingWEIGHING · F = G − F′",
+      "05Archimedes' principleARCHIMEDES' PRINCIPLE",
+      "06Sink or float: the submarineFLOAT · HOVER · SINK",
+      "07Ships and the load lineDISPLACEMENT · LOAD LINE",
+      "08Hydrometer and draft surveyHYDROMETER · DRAFT SURVEY",
+      "09In-class testingQUIZ",
+      "Clear",
+      "Hide / show measurements (])",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 2,
+    "inputs": [
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 1,
+    "canvases": [
+      {
+        "width": 360,
+        "height": 225
+      }
+    ],
+    "svgsCount": 3,
+    "entryBundle": "Page-DeOlOdd7.js",
+    "entrySizeBytes": 62268,
+    "jsChunks": [
+      "Page-DeOlOdd7.js",
+      "BufferGeometryUtils-DiXVpt-v.js",
+      "OutputPass-BatT9Phn.js",
+      "GLTFLoader-DzLSdBLK.js",
+      "GTAOPass-CllSc1fu.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "classroom-DZbhOgYV.js",
+      "common-CuRu0ByS.js",
+      "harborWorld-Dl32MA4J.js",
+      "interact-CuRVK5nc.js",
+      "parts-DHFkcWjB.js",
+      "vessel-C4LcCjah.js",
+      "seaWorld-B-M7yRy3.js"
+    ],
+    "cssChunks": [
+      "LanguageSwitcher-G8ZoNuu-.css",
+      "index-DSYFP3J2.css"
+    ],
+    "modelsGlb": [
+      "aircon-CXt4f5W-.glb",
+      "boulder1-C9paU16i.glb",
+      "boulder2-VZUlr06h.glb",
+      "buoy-DjhRMK76.glb",
+      "clipboard-Cy8nfvB7.glb",
+      "hydrant-Ba8pD3uR.glb",
+      "jerrycan-B-s_csD_.glb",
+      "lifebuoy-DUjDtz3L.glb",
+      "lifejacket-lmGujIgM.glb",
+      "marker-DiK7rGpT.glb",
+      "propane-BHgqhW_G.glb",
+      "rocks1-Dx7vTPJn.glb",
+      "rocks2-CQh8wm-I.glb",
+      "shrub2-DglA4FxS.glb",
+      "toolbox-CaaYg8tE.glb",
+      "ubox-CBwZY9WX.glb",
+      "ubox2-Dn6rO64B.glb"
+    ],
+    "textures": [
+      "container_arm-YsqBxgA1.webp",
+      "container_diff-DgpMfH4U.webp",
+      "container_nor-CrheWKk6.webp",
+      "deck_arm-D9FAkBuX.webp",
+      "deck_diff-BL88OImr.webp",
+      "deck_nor-tcgnoe5e.webp",
+      "brick_arm-DDvpmo14.webp",
+      "brick_diff-i5vIAy53.webp",
+      "brick_nor-ClN8w5CO.webp",
+      "gravel_arm-YrbNQPZE.webp",
+      "gravel_diff-Dme8vZuS.webp",
+      "gravel_nor-c2-TseGf.webp",
+      "greybrick_arm-D0mmrPR2.webp",
+      "greybrick_diff-W5U28xtB.webp",
+      "greybrick_nor-BcvDhFDK.webp",
+      "paint_arm-BtvMA06a.webp",
+      "paint_diff-RYyGtI7R.webp",
+      "paint_nor-DgERPfRh.webp",
+      "paving_arm-BijyS-0R.webp",
+      "paving_diff-1chW_-7t.webp",
+      "paving_nor-BEvuXQ0z.webp",
+      "plank_arm-CztMy41m.webp",
+      "plank_diff-DPUnSb0W.webp",
+      "plank_nor-BoGKkjWD.webp",
+      "plaster_arm-Cfb11IhU.webp",
+      "plaster_diff-8YryIgkR.webp",
+      "plaster_nor-yIOEeYtP.webp",
+      "plywood_arm-DX2W7hCk.webp",
+      "plywood_diff-hlQjzcZn.webp",
+      "plywood_nor-DiJsFBQy.webp",
+      "roof_arm-BVNVepAl.webp",
+      "roof_diff-D8gURMyk.webp",
+      "roof_nor-C0ncP7EH.webp",
+      "sky_court-BKHrsJQE.webp",
+      "sky_court-BLHJ2ADI.hdr",
+      "sky_site-C35ymwQp.hdr",
+      "sky_site-Co0CA3Qo.webp",
+      "slab_arm-OyJUI_RU.webp",
+      "slab_diff-Bzxi6irn.webp",
+      "slab_nor-D2MZT0BN.webp",
+      "stone_arm-BtbxRslK.webp",
+      "stone_diff-BY4WyVGQ.webp",
+      "stone_nor-C3pKNtms.webp",
+      "timber_arm-B4nRhU3W.webp",
+      "timber_diff-DKgHT6BQ.webp",
+      "timber_nor-Car--EPG.webp",
+      "wall_arm-Tlafsur7.webp",
+      "wall_diff-CNpUUuOJ.webp",
+      "wall_nor-BRpb-23f.webp",
+      "hull_arm-zQscWHGc.webp",
+      "hull_diff-DFhyMi90.webp",
+      "hull_nor-D6yvnWxW.webp",
+      "mud_arm-D9rHUCc6.webp",
+      "mud_diff-CQp6dlhE.webp",
+      "mud_nor-KidsLgDk.webp",
+      "quay_arm-BSGmLlcE.webp",
+      "quay_diff-BLAezi9L.webp",
+      "quay_nor-BdwuX0G4.webp",
+      "rock_arm-C0UEQVzG.webp",
+      "rock_diff-B0OXFJjS.webp",
+      "rock_nor-BD16lJKl.webp",
+      "sand_arm-Cu1fOPdJ.webp",
+      "sand_diff-BRysB-vE.webp",
+      "sand_nor-ZmfE7Ynv.webp",
+      "shed_arm-3PuhWMXh.webp",
+      "shed_diff-BLOt08xe.webp",
+      "shed_nor-C5pAruDV.webp",
+      "sky_harbor-BruSQyW8.hdr",
+      "sky_harbor-LXJSRKim.webp",
+      "wall_arm-djby99-C.webp",
+      "wall_diff-DMAj46MB.webp",
+      "wall_nor-DS8uKrFH.webp"
+    ],
+    "binaryDatasets": []
+  },
+  {
+    "index": 5,
+    "slug": "rocket",
+    "route": "/labs/rocket",
+    "subject": "physics",
+    "name": "RocketLab",
+    "screenshot": "screenshots/labs/05-rocket.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Shenzhou Launch & Return · RocketLab",
+    "headings": [
+      "Meet the Long March 2F",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Big screen",
+      "Quality first",
+      "↺ Redo the experiment",
+      "Part labels",
+      "Compare with real mission",
+      "00 Meet the rocket",
+      "01 Liftoff",
+      "02 Through the atmosphere",
+      "03 Staging",
+      "04 Orbit",
+      "05 In orbit",
+      "06 Re-entry",
+      "07 Landing",
+      "‹",
+      "00 / 07",
+      "›",
+      "Notes",
+      "00Meet the Long March 2FHow a rocket is built · What each part does",
+      "01Ignition and liftoffNewton's third law · Thrust-to-weight ratio",
+      "02Through the atmosphereVariable-mass motion · Max-Q · Overload",
+      "03Dropping dead weightStaging · Tsiolkovsky rocket equation",
+      "04Reaching orbitGravity turn · First cosmic velocity · Weightlessness",
+      "05Orbital flightGravity as the centripetal force · Period",
+      "06Re-entering the atmosphereEnergy conversion · Blackout · Entry angle",
+      "07Parachutes and landingTerminal velocity · Retro-rockets · Impulse–momentum theorem",
+      "Escape tower",
+      "Fairing",
+      "Shenzhou spacecraft",
+      "Second stage",
+      "Interstage",
+      "First stage",
+      "Boosters",
+      "Engines",
+      "Fly again with the new parameters",
+      "Closed",
+      "Removed",
+      "Collapse / expand the telemetry panel (])",
+      "Broadcast",
+      "Free camera"
+    ],
+    "inputsCount": 3,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 1,
+    "canvases": [
+      {
+        "width": 360,
+        "height": 225
+      }
+    ],
+    "svgsCount": 3,
+    "entryBundle": "Page-B2lJL2br.js",
+    "entrySizeBytes": 491781,
+    "jsChunks": [
+      "Page-B2lJL2br.js",
+      "BufferGeometryUtils-DiXVpt-v.js",
+      "OutputPass-BatT9Phn.js",
+      "GLTFLoader-DzLSdBLK.js",
+      "GTAOPass-CllSc1fu.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "RoundedBoxGeometry-BAi4Xi_u.js",
+      "classroom-DZbhOgYV.js",
+      "katex.min-C3Jei3iH.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [
+      "barrier-DwclYXE_.glb",
+      "boulder1-J7cL1xDe.glb",
+      "boulder2-B_312v0B.glb",
+      "bush-yCjlA9WX.glb",
+      "deadtree-DbQr9-Uc.glb",
+      "lamp-B6BUv8PE.glb",
+      "propane-BHgqhW_G.glb",
+      "rocks-BV6hz2Cv.glb",
+      "searchlight-DeN-OQlN.glb",
+      "shrub1-zHad8llW.glb",
+      "shrub2-BCMowv96.glb",
+      "ubox-BPYjxNUb.glb"
+    ],
+    "textures": [
+      "apron_arm-DmHYWQoM.webp",
+      "apron_diff-Dr2fyMQA.webp",
+      "apron_nor-Bs0iLY-d.webp",
+      "asphalt_arm-C3MAheNh.webp",
+      "asphalt_diff-CirA7TPg.webp",
+      "asphalt_nor-CIqq7Sma.webp",
+      "clouds-rux0vEQy.webp",
+      "day-tSkfRwhG.webp",
+      "deck_arm-D9FAkBuX.webp",
+      "deck_diff-BL88OImr.webp",
+      "deck_nor-tcgnoe5e.webp",
+      "dongfeng_far_dem-Cjgbrtc8.webp",
+      "dongfeng_far_img-B4nFna-q.webp",
+      "dongfeng_near_dem-D0KjS-3M.webp",
+      "dongfeng_near_img-C4s2eYE7.webp",
+      "gravel_arm-YrbNQPZE.webp",
+      "gravel_diff-Dme8vZuS.webp",
+      "gravel_nor-c2-TseGf.webp",
+      "ground_arm-erKBipPV.webp",
+      "ground_diff-Cier-H-a.webp",
+      "ground_nor-CTXh79iy.webp",
+      "jiuquan_far_dem-Cm84CL5O.webp",
+      "jiuquan_far_img-CvMhV2TG.webp",
+      "jiuquan_near_dem-CC43EmsW.webp",
+      "jiuquan_near_img-DbEu_XkJ.webp",
+      "night-7j0D73E-.webp",
+      "paint_arm-QEJQtxe1.webp",
+      "paint_diff-C2qcBRdY.webp",
+      "paint_nor-BrC2RWBq.webp",
+      "sheet_arm-CLHs9hNY.webp",
+      "sheet_diff-ClH5CZb6.webp",
+      "sheet_nor-DKaXluxw.webp",
+      "steppe_arm-BCPTP-QV.webp",
+      "steppe_diff-DWPDxSz8.webp",
+      "steppe_nor-PzqNivIR.webp",
+      "wall_arm-Tlafsur7.webp",
+      "wall_diff-CNpUUuOJ.webp",
+      "wall_nor-BRpb-23f.webp",
+      "water-CiZebwCi.webp"
+    ],
+    "binaryDatasets": []
+  },
+  {
+    "index": 6,
+    "slug": "optics",
+    "route": "/labs/optics",
+    "subject": "physics",
+    "name": "OpticsLab",
+    "screenshot": "screenshots/labs/06-optics.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Optics Bench · OpticsLab",
+    "headings": [
+      "OPTICSLAB Optics Bench",
+      "Law of Reflection",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Previous topic (←)",
+      "Next topic (→)",
+      "View",
+      "Big screen",
+      "Full screen (F)",
+      "01 Law of Reflection Reflection",
+      "02 Plane Mirror Images Plane mirror image",
+      "03 Refraction of Light Refraction",
+      "04 Total Internal Reflection & Optical Fibers Total internal reflection",
+      "05 Prism Dispersion Dispersion",
+      "06 Convex Lens Imaging Converging lens",
+      "07 The Eye & Vision Correction The eye",
+      "08 Double-Slit Interference Young's double slit",
+      "09 Single-Slit Diffraction & Gratings Diffraction",
+      "10 Thin-Film Interference Thin films",
+      "11 Polarization of Light Polarization",
+      "12 Free Optics Bench Sandbox",
+      "Data table",
+      "r-i",
+      "CSV",
+      "Collapse / expand data dock",
+      "● Record data",
+      "Darkroom",
+      "Smoke to show light paths",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 5,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 2,
+    "canvases": [
+      {
+        "width": 216,
+        "height": 143
+      },
+      {
+        "width": 300,
+        "height": 150
+      }
+    ],
+    "svgsCount": 10,
+    "entryBundle": "Page-Dg6HGeQC.js",
+    "entrySizeBytes": 107956,
+    "jsChunks": [
+      "Page-Dg6HGeQC.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "OutputPass-BatT9Phn.js",
+      "RoundedBoxGeometry-BAi4Xi_u.js",
+      "charts-BaNqBodc.js",
+      "textures-CyhX4iXQ.js",
+      "classroom-DZbhOgYV.js",
+      "interact-CuRVK5nc.js",
+      "theme-Cs3E-7um.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [],
+    "binaryDatasets": []
+  },
+  {
+    "index": 7,
+    "slug": "waves",
+    "route": "/labs/waves",
+    "subject": "physics",
+    "name": "WaveLab",
+    "screenshot": "screenshots/labs/07-waves.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Oscillations & Waves · WaveLab",
+    "headings": [
+      "WAVELAB Oscillations & Waves",
+      "Spring Oscillator",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Previous topic (←)",
+      "Next topic (→)",
+      "View",
+      "Big screen",
+      "Full screen (F)",
+      "01 Spring Oscillator Simple harmonic motion",
+      "02 Simple Pendulum Simple pendulum",
+      "03 Energy in Simple Harmonic Motion Energy & damping",
+      "04 Forced Oscillation & Resonance Resonance",
+      "05 Formation of Mechanical Waves How waves form",
+      "06 Reflection of Waves Reflection at boundaries",
+      "07 Superposition & Standing Waves Superposition & standing waves",
+      "08 Interference & Diffraction of Water Waves Ripple tank",
+      "09 Doppler Effect Doppler effect",
+      "10 Properties of Sound & Resonance Sound & resonance tube",
+      "11 Sandbox Sandbox",
+      "x-t",
+      "v-t",
+      "Data table",
+      "T-√m",
+      "CSV",
+      "Collapse / expand data dock",
+      "Release again",
+      "● Record data",
+      "pause",
+      "Sound",
+      "1×",
+      "¼×",
+      "⅒×",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 5,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 2,
+    "canvases": [
+      {
+        "width": 216,
+        "height": 143
+      },
+      {
+        "width": 300,
+        "height": 150
+      }
+    ],
+    "svgsCount": 11,
+    "entryBundle": "Page-Byij-sEw.js",
+    "entrySizeBytes": 72719,
+    "jsChunks": [
+      "Page-Byij-sEw.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "OutputPass-BatT9Phn.js",
+      "RoundedBoxGeometry-BAi4Xi_u.js",
+      "charts-BaNqBodc.js",
+      "textures-CyhX4iXQ.js",
+      "classroom-DZbhOgYV.js",
+      "interact-CuRVK5nc.js",
+      "theme-Cs3E-7um.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [],
+    "binaryDatasets": []
+  },
+  {
+    "index": 8,
+    "slug": "fields",
+    "route": "/labs/fields",
+    "subject": "physics",
+    "name": "FieldLab",
+    "screenshot": "screenshots/labs/08-fields.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Electric & Magnetic Fields · FieldLab",
+    "headings": [
+      "FIELDLAB Electric & Magnetic Fields",
+      "Field Lines & Equipotentials",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Previous topic (←)",
+      "Next topic (→)",
+      "View",
+      "Big screen",
+      "Full screen (F)",
+      "01 Field Lines & Equipotentials Field lines & equipotentials",
+      "02 Work by the Field & Potential Energy Work & potential energy",
+      "03 Parallel-Plate Capacitor Parallel-plate capacitor",
+      "04 Cathode-Ray Tube Cathode-ray tube",
+      "05 Magnetic Field Lines Magnetic field lines",
+      "06 Ampère Force Force on a current",
+      "07 Lorentz Force Lorentz force",
+      "08 Mass Spectrometer & Cyclotron Mass spectrometer & cyclotron",
+      "09 Electromagnetic Induction & Lenz's Law Induction & Lenz's law",
+      "10 AC Generator AC generator",
+      "11 Sandbox Sandbox",
+      "Probe readings",
+      "φ - x",
+      "CSV",
+      "Collapse / expand data dock",
+      "Single",
+      "Like",
+      "Unlike",
+      "Unequal",
+      "Three",
+      "Show field lines",
+      "Show equipotentials",
+      "3D potential surface",
+      "Darkroom",
+      "mark",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 4,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 2,
+    "canvases": [
+      {
+        "width": 216,
+        "height": 143
+      },
+      {
+        "width": 300,
+        "height": 150
+      }
+    ],
+    "svgsCount": 10,
+    "entryBundle": "Page-Dy1mvLMA.js",
+    "entrySizeBytes": 144534,
+    "jsChunks": [
+      "Page-Dy1mvLMA.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "LineSegments2-DrChBX-a.js",
+      "OutputPass-BatT9Phn.js",
+      "RoundedBoxGeometry-BAi4Xi_u.js",
+      "charts-BaNqBodc.js",
+      "textures-CyhX4iXQ.js",
+      "classroom-DZbhOgYV.js",
+      "interact-CuRVK5nc.js",
+      "theme-Cs3E-7um.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [],
+    "binaryDatasets": []
+  },
+  {
+    "index": 9,
+    "slug": "contour",
+    "route": "/labs/contour",
+    "subject": "geography",
+    "name": "Contour 3D",
+    "screenshot": "screenshots/labs/09-contour.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Contour 3D Lab",
+    "headings": [
+      "CONTOUR·3D Contour terrain · 3D teaching demonstration",
+      "Understand contour topographic maps",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Previous (←)",
+      "Next (→)",
+      "View",
+      "Big screen",
+      "full screen",
+      "00 Understand contour topographic maps OVERVIEW",
+      "01 The formation of contour lines HOW CONTOURS FORM",
+      "02 Altitude and relative altitude ELEVATION",
+      "03 Contour distance and slope INTERVAL & SLOPE",
+      "04 Mountain tops and basins SUMMIT & BASIN",
+      "05 Ridges and Valleys RIDGE & VALLEY",
+      "06 Saddle SADDLE",
+      "07 steep cliff CLIFF",
+      "08 Terrain profile TOPOGRAPHIC PROFILE",
+      "09 In-class testing QUIZ",
+      "enlarge",
+      "×",
+      "surround view",
+      "Enter the first section",
+      "50 m",
+      "100 m",
+      "200 m",
+      "Real scene",
+      "layered coloring",
+      "slope",
+      "Contour lines",
+      "ladder model",
+      "Landform annotation",
+      "projection basemap",
+      "river lake",
+      "vegetation",
+      "cloud shadow",
+      "auto-rotate",
+      "Report an issue",
+      "Submit feedback"
+    ],
+    "inputsCount": 3,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 3,
+    "canvases": [
+      {
+        "width": 208,
+        "height": 210
+      },
+      {
+        "width": 75,
+        "height": 75
+      },
+      {
+        "width": 300,
+        "height": 150
+      }
+    ],
+    "svgsCount": 13,
+    "entryBundle": "Page-B5hhsjVV.js",
+    "entrySizeBytes": 71406,
+    "jsChunks": [
+      "Page-B5hhsjVV.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "OrbitControls-D-zZTbsE.js",
+      "classroom-DZbhOgYV.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [],
+    "binaryDatasets": []
+  },
+  {
+    "index": 10,
+    "slug": "atmos",
+    "route": "/labs/atmos",
+    "subject": "geography",
+    "name": "AtmosFlow",
+    "screenshot": "screenshots/labs/10-atmos.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Atmospheric Circulation Lab",
+    "headings": [
+      "ATMOS·FLOW Atmospheric circulation · Particle animation demonstration",
+      "Overview of Atmospheric Movements",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Previous (←)",
+      "Next (→)",
+      "Big screen",
+      "Full screen (F)",
+      "00 Overview of Atmospheric Movements OVERVIEW",
+      "01 Thermodynamic circulation principle THERMAL CIRCULATION",
+      "02 urban heat island circulation URBAN HEAT ISLAND",
+      "03 sea ​​and land breeze SEA & LAND BREEZE",
+      "04 valley wind MOUNTAIN & VALLEY BREEZE",
+      "05 Single-cell circulation SINGLE-CELL MODEL",
+      "06 Three-cell circulation THREE-CELL MODEL",
+      "07 Pressure and wind belts PRESSURE & WIND BELTS",
+      "08 Seasonal movement SEASONAL SHIFT",
+      "09 Distribution of sea and land and monsoon LAND–SEA CONTRAST & MONSOON",
+      "10 In-class testing QUIZ",
+      "01–04 Thermal circulation A four-step explanation, urban heat islands, sea and land breezes, and mountain and valley breezes, shown with particles in a 2D cross section.",
+      "05–09 Global atmospheric circulation Single-cell and three-cell models, pressure and wind belts, seasonal shifts, and land–sea patterns and monsoons using NCEP data.",
+      "Ideal model",
+      "Real climate · NCEP",
+      "surface wind",
+      "circulation profile",
+      "air pressure belt",
+      "Graticule",
+      "clouds",
+      "mark",
+      "auto-rotate",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 3,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 2,
+    "canvases": [
+      {
+        "width": 208,
+        "height": 211
+      },
+      {
+        "width": 208,
+        "height": 210
+      }
+    ],
+    "svgsCount": 7,
+    "entryBundle": "Page-C4mCNnfJ.js",
+    "entrySizeBytes": 67606,
+    "jsChunks": [
+      "Page-C4mCNnfJ.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "OrbitControls-D-zZTbsE.js",
+      "classroom-DZbhOgYV.js",
+      "earth_bm_07-Bg3eKi32.js",
+      "earth_clouds_1024-D9rYbcmU.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [
+      "earth_bm_07-BDPAypd3.webp",
+      "earth_bm_01-yIuzfkz1.webp",
+      "earth_clouds_1024-CKDLEBqO.png",
+      "earth_lights_2048-DB_KwUMR.webp",
+      "earth_normal_2048-BD2vMuPH.jpg",
+      "earth_specular_2048-6aAFN27D.jpg"
+    ],
+    "binaryDatasets": [
+      "climate-Dn10DvAr.bin"
+    ]
+  },
+  {
+    "index": 11,
+    "slug": "earth",
+    "route": "/labs/earth",
+    "subject": "geography",
+    "name": "EarthMotion",
+    "screenshot": "screenshots/labs/11-earth.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Earth Motion Lab",
+    "headings": [
+      "EARTH·MOTION Earth Movement · 3D Demonstration",
+      "Overview of Earth's Movements",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Previous (←)",
+      "Next (→)",
+      "View",
+      "Big screen",
+      "Full screen (F)",
+      "00 Overview of Earth's Movements Overview",
+      "01 Earth's rotation Rotation",
+      "02 Day–night cycle and terminator Day, night & terminator",
+      "03 Earth's revolution Revolution",
+      "04 Subsolar point movement Subsolar point",
+      "05 Day length Length of day",
+      "06 Noon solar altitude Noon sun altitude",
+      "07 changing of seasons Seasons",
+      "08 In-class testing Quiz",
+      "Play for one year (space)",
+      "March equinox",
+      "June solstice",
+      "September equinox",
+      "December solstice",
+      "Play for one year",
+      "mark",
+      "Graticule",
+      "lens surround",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 3,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 4,
+    "canvases": [
+      {
+        "width": 206,
+        "height": 210
+      },
+      {
+        "width": 206,
+        "height": 210
+      },
+      {
+        "width": 300,
+        "height": 150
+      },
+      {
+        "width": 151,
+        "height": 17
+      }
+    ],
+    "svgsCount": 10,
+    "entryBundle": "Page-hLcwwmFs.js",
+    "entrySizeBytes": 62050,
+    "jsChunks": [
+      "Page-hLcwwmFs.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "OrbitControls-D-zZTbsE.js",
+      "classroom-DZbhOgYV.js",
+      "earth_bm_07-Bg3eKi32.js",
+      "earth_clouds_1024-D9rYbcmU.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [
+      "earth_bm_07-BDPAypd3.webp",
+      "earth_bm_01-yIuzfkz1.webp",
+      "earth_clouds_1024-CKDLEBqO.png",
+      "earth_lights_2048-DB_KwUMR.webp",
+      "earth_normal_2048-BD2vMuPH.jpg",
+      "earth_specular_2048-6aAFN27D.jpg"
+    ],
+    "binaryDatasets": []
+  },
+  {
+    "index": 12,
+    "slug": "drift",
+    "route": "/labs/drift",
+    "subject": "geography",
+    "name": "TerraDrift",
+    "screenshot": "screenshots/labs/12-drift.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Land and Sea Change",
+    "headings": [
+      "TERRA·DRIFT Land–sea change · Plate tectonics",
+      "Land–sea change",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Previous (←)",
+      "Next (→)",
+      "View",
+      "Big screen",
+      "Full screen (F)",
+      "00 Land–sea change Seas become fields",
+      "01 Marine fossils on the mountain Marine fossils on the roof of the world",
+      "02 Ancient river channel under the strait A land bridge beneath the strait",
+      "03 continental drift hypothesis Wegener's continental drift",
+      "04 Breakup of Pangaea Breakup of Pangaea",
+      "05 Six major plates Plate tectonics",
+      "06 Volcanoes and Earthquakes Volcanoes & earthquakes",
+      "07 Rupture and collision Plates pull apart & collide",
+      "08 In-class testing Quiz",
+      "Play (space)",
+      "i Marine fossils in the Himalayas Marine fossils in high mountain rocks — crustal movement → 01",
+      "ii Ancient river channels in the Taiwan Strait Ancient channels and human remains on the seabed — sea-level change → 02",
+      "iii Land reclamation in the Netherlands About one fifth of its land was reclaimed from the sea — human activity VIEW",
+      "mark",
+      "Graticule",
+      "lens surround",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 2,
+    "inputs": [
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 3,
+    "canvases": [
+      {
+        "width": 206,
+        "height": 210
+      },
+      {
+        "width": 206,
+        "height": 210
+      },
+      {
+        "width": 300,
+        "height": 150
+      }
+    ],
+    "svgsCount": 9,
+    "entryBundle": "Page-B5ywNY1d.js",
+    "entrySizeBytes": 207555,
+    "jsChunks": [
+      "Page-B5ywNY1d.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "OrbitControls-D-zZTbsE.js",
+      "classroom-DZbhOgYV.js",
+      "earth_bm_07-Bg3eKi32.js",
+      "land-50m-fTrrQOwI.js",
+      "mercator-pWFOIJMN.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [
+      "earth_bm_07-BDPAypd3.webp"
+    ],
+    "binaryDatasets": []
+  },
+  {
+    "index": 13,
+    "slug": "water",
+    "route": "/labs/water",
+    "subject": "geography",
+    "name": "WaterCycle",
+    "screenshot": "screenshots/labs/13-water.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Water Cycle 3D Sandbox · WaterCycle",
+    "headings": [
+      "← WEDULAB English Big screen WATER·CYCLE Water cycle 3D sandbox — from the ocean to the mountains and back to the sea Ocean cycle Sea–land cycle Land cycle",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Big screen",
+      "01Water on EarthWater on Earth",
+      "02Three states of waterThree states of water",
+      "03Sea–land cycleSea–land cycle",
+      "04Three types of water cycleThree types of cycle",
+      "05Infiltration vs surface runoffInfiltration vs runoff",
+      "06Why the water cycle mattersWhy the cycle matters",
+      "07Urbanisation and sponge citiesUrbanisation & sponge city",
+      "08Human impactsHuman impacts",
+      "09Water balanceWater balance",
+      "10In-class testingCheck yourself",
+      "11Free explorationSandbox",
+      "01 Water on Earth Water on Earth",
+      "Previous topic (,)",
+      "Next topic (.)",
+      "Collapse / expand",
+      "Pause (space)",
+      "1×",
+      "3×",
+      "8×",
+      "Ocean water 96.5 2,500 years",
+      "Glaciers and permanent snow 1.7 9,700 years",
+      "Groundwater 1.7 1,400 years",
+      "Ground ice in permafrost 0.022 10,000 years",
+      "Lake water 0.013 17 years",
+      "Soil moisture 0.0012 1 years",
+      "Atmospheric water 0.0009 8 days",
+      "Swamp water 0.0008 5 years",
+      "River water 0.0002 16 days",
+      "Biological water 0.0001 12 h",
+      "Process labelsL",
+      "Reset viewR",
+      "Collapse / expand the right panel (])",
+      "End",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 3,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 1,
+    "canvases": [
+      {
+        "width": 360,
+        "height": 225
+      }
+    ],
+    "svgsCount": 10,
+    "entryBundle": "Page-Cp5YDYOL.js",
+    "entrySizeBytes": 149677,
+    "jsChunks": [
+      "Page-Cp5YDYOL.js",
+      "BufferGeometryUtils-DiXVpt-v.js",
+      "OutputPass-BatT9Phn.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "RoundedBoxGeometry-BAi4Xi_u.js",
+      "classroom-DZbhOgYV.js",
+      "controls-plM8A_Te.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [],
+    "binaryDatasets": []
+  },
+  {
+    "index": 14,
+    "slug": "cell",
+    "route": "/labs/cell",
+    "subject": "biology",
+    "name": "CellLab",
+    "screenshot": "screenshots/labs/14-cell.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Cell · 3D structure",
+    "headings": [
+      "CELLLAB Cell · 3D structure",
+      "Cell overview",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Previous (←)",
+      "Next (→)",
+      "View",
+      "Full screen (F)",
+      "01 Cell overview The eukaryotic cell",
+      "02 Organelles in detail Organelles up close",
+      "03 Animal and plant cells Animal vs. plant cell",
+      "04 Prokaryotic and eukaryotic cells Prokaryote vs. eukaryote",
+      "05 Fluid mosaic model",
+      "06 Movement across the membrane Membrane transport",
+      "07 Synthesis and transport of secretory proteins The secretory pathway",
+      "08 Cytoskeleton and cytoplasmic streaming Cytoskeleton & motor proteins",
+      "Collapse chart",
+      "Nucleus",
+      "Rough ER",
+      "Smooth ER",
+      "Golgi apparatus",
+      "Mitochondrion",
+      "Lysosome",
+      "Peroxisome",
+      "Centrosome",
+      "Vesicle",
+      "Cell membrane",
+      "Scientific illustration",
+      "Fluorescence microscopy",
+      "Cutaway",
+      "Labels",
+      "auto-rotate",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 2,
+    "inputs": [
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 2,
+    "canvases": [
+      {
+        "width": 209,
+        "height": 210
+      },
+      {
+        "width": 300,
+        "height": 150
+      }
+    ],
+    "svgsCount": 9,
+    "entryBundle": "Page-DyP6Ndsv.js",
+    "entrySizeBytes": 228326,
+    "jsChunks": [
+      "Page-DyP6Ndsv.js",
+      "BufferGeometryUtils-DiXVpt-v.js",
+      "OutputPass-BatT9Phn.js",
+      "LanguageSwitcher-DL1A1gCa.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [],
+    "binaryDatasets": []
+  },
+  {
+    "index": 15,
+    "slug": "micro",
+    "route": "/labs/micro",
+    "subject": "biology",
+    "name": "MicroLab",
+    "screenshot": "screenshots/labs/15-micro.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Microscope Bench · MicroLab",
+    "headings": [
+      "← WEDULAB English MICROLAB CX-26 · Research biological microscope Interactive 3D optics — turn the knobs and focus it yourself Demo: operating the research microscope",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Demo: operating the research microscope",
+      "Stop demo",
+      "01Meet the microscopeAnatomy of a microscope",
+      "02Proper techniqueUsing a microscope",
+      "03Image formationAn inverted image",
+      "04Low to high powerFrom low to high power",
+      "05Locate the speckWhere is the speck?",
+      "06Plant cellOnion epidermis",
+      "07Animal cellHuman cheek cells",
+      "08ParameciumParamecium, alive",
+      "09Leaves and chloroplastsStomata & cyclosis",
+      "10Plasmolysis and deplasmolysisPlasmolysis",
+      "11MitosisOnion root tip",
+      "12Blood smears and oil immersionBlood smear, oil immersion",
+      "13MicrometerMeasuring with micrometers",
+      "14HemocytometerCounting yeast",
+      "15Bright field, dark field and phase contrastContrast methods",
+      "16Free observationFree exploration",
+      "Letter “e” slide",
+      "Character “up” slide",
+      "Onion scale leaf inner epidermisAllium cepa",
+      "Purple onion scale leaf outer epidermisAllium cepa",
+      "Potato starch grainsSolanum tuberosum",
+      "Peanut cotyledon section (Sudan III)Arachis hypogaea",
+      "Hydrilla leafHydrilla verticillata",
+      "Broad bean leaf lower epidermisVicia faba",
+      "Leaf cross-sectionFolium, t.s.",
+      "Sunflower stem, cross-sectionHelianthus annuus",
+      "SpirogyraSpirogyra sp.",
+      "Onion root tip mitosis slideAllium cepa",
+      "Pollen grain slide",
+      "Human cheek epithelial cells",
+      "Human blood smearHomo sapiens",
+      "Frog blood smearRana",
+      "Skeletal muscle, longitudinalMusculus skeletalis",
+      "Spinal cord smear (motor neurons)Medulla spinalis",
+      "Paramecium cultureParamecium caudatum",
+      "Pond water drop (live)Euglena · Volvox · Rotifera",
+      "Amoeba proteus (live)Amoeba proteus"
+    ],
+    "inputsCount": 4,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 3,
+    "canvases": [
+      {
+        "width": 360,
+        "height": 225
+      },
+      {
+        "width": 84,
+        "height": 84
+      },
+      {
+        "width": 85,
+        "height": 85
+      }
+    ],
+    "svgsCount": 8,
+    "entryBundle": "Page-DOH3Ehsl.js",
+    "entrySizeBytes": 328563,
+    "jsChunks": [
+      "Page-DOH3Ehsl.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "OutputPass-BatT9Phn.js",
+      "RoundedBoxGeometry-BAi4Xi_u.js",
+      "charts-BaNqBodc.js",
+      "textures-CyhX4iXQ.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [],
+    "binaryDatasets": []
+  },
+  {
+    "index": 16,
+    "slug": "pea",
+    "route": "/labs/pea",
+    "subject": "biology",
+    "name": "PeaLab",
+    "screenshot": "screenshots/labs/16-pea.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Mendel's Pea Hybridization · PeaLab",
+    "headings": [
+      "← WEDULAB English PEALAB Mendel's pea hybridization Brno · the pea garden of St Thomas's Abbey",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "01 Why peas? Why peas?",
+      "Previous topic (,)",
+      "Next topic (.)",
+      "Collapse / expand",
+      "Close-up of a flower",
+      "See four kinds of seed",
+      "Play / pause (Space)",
+      "Next season →",
+      "To the workbench",
+      "Garden overview",
+      "Ⅰ",
+      "Sow",
+      "Harvest",
+      "Ⅱ",
+      "Ⅲ",
+      "Ⅳ",
+      "Ⅴ",
+      "Ⅵ",
+      "Seed shape R / r",
+      "Cotyledon colour Y / y",
+      "Flower colour A / a",
+      "Pod shape V / v",
+      "Pod colour Gp / gp",
+      "Flower position Fa / fa",
+      "Stem height D / d",
+      "Counts",
+      "Punnett square",
+      "Mendel's data",
+      "Log",
+      "Collapse / expand the right panel (])",
+      "Back to the garden (Esc)",
+      "Shell and sort",
+      "Enlarge sample ×10",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 6,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 1,
+    "canvases": [
+      {
+        "width": 360,
+        "height": 225
+      }
+    ],
+    "svgsCount": 9,
+    "entryBundle": "Page-D-WJP1zN.js",
+    "entrySizeBytes": 120037,
+    "jsChunks": [
+      "Page-D-WJP1zN.js",
+      "BokehPass-CJSnZ29N.js",
+      "OutputPass-BatT9Phn.js",
+      "BufferGeometryUtils-DiXVpt-v.js",
+      "GTAOPass-CllSc1fu.js",
+      "LanguageSwitcher-DL1A1gCa.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [],
+    "binaryDatasets": []
+  },
+  {
+    "index": 17,
+    "slug": "atp",
+    "route": "/labs/atp",
+    "subject": "biology",
+    "name": "ATPLab",
+    "screenshot": "screenshots/labs/17-atp.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "The Cell's Energy Currency · ATPLab",
+    "headings": [
+      "Where Does a Firefly's Light Come From?",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Big screen",
+      "↺ Redo the experiment",
+      "Labels",
+      "01 Firefly",
+      "02 The Structure of ATP",
+      "03 Interconversion",
+      "04 ATP synthase",
+      "05 In-class testing",
+      "‹",
+      "01 / 05",
+      "›",
+      "Notes",
+      "01Where Does a Firefly's Light Come From?The firefly lantern",
+      "02The Structure of ATPAdenosine triphosphate",
+      "03Interconversion of ATP and ADPThe ATP–ADP cycle",
+      "04ATP synthaseA rotary molecular motor",
+      "05In-class testingQuiz",
+      "Collapse / expand the right panel (])",
+      "Grind the lanterns with the pestle",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 5,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 2,
+    "canvases": [
+      {
+        "width": 360,
+        "height": 225
+      },
+      {
+        "width": 300,
+        "height": 150
+      }
+    ],
+    "svgsCount": 3,
+    "entryBundle": "Page-C0flLY0O.js",
+    "entrySizeBytes": 84295,
+    "jsChunks": [
+      "Page-C0flLY0O.js",
+      "BokehPass-CJSnZ29N.js",
+      "OutputPass-BatT9Phn.js",
+      "BufferGeometryUtils-DiXVpt-v.js",
+      "GTAOPass-CllSc1fu.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "classroom-DZbhOgYV.js",
+      "collector-C4eoWpge.js",
+      "common-U6N069e6.js",
+      "textures-BBGtyVdD.js",
+      "kit-6RJvBWdI.js",
+      "stage-BTHgC5mM.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [],
+    "binaryDatasets": []
+  },
+  {
+    "index": 18,
+    "slug": "dna",
+    "route": "/labs/dna",
+    "subject": "biology",
+    "name": "DNALab",
+    "screenshot": "screenshots/labs/18-dna.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "The Structure of DNA · DNALab",
+    "headings": [
+      "Photo 51",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Big screen",
+      "↺ Redo the experiment",
+      "Labels",
+      "01 Photo 51",
+      "02 Building",
+      "03 Double helix",
+      "04 In-class testing",
+      "‹",
+      "01 / 04",
+      "›",
+      "Notes",
+      "01Photo 51Photo 51",
+      "02Build a DNA ModelBuilding the model",
+      "03The DNA Double HelixB-DNA",
+      "04In-class testingQuiz",
+      "Single",
+      "Double",
+      "Calculated left, measured right",
+      "Calculated only",
+      "Collapse / expand the right panel (])",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 5,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 2,
+    "canvases": [
+      {
+        "width": 360,
+        "height": 225
+      },
+      {
+        "width": 300,
+        "height": 150
+      }
+    ],
+    "svgsCount": 3,
+    "entryBundle": "Page-B3emj1UB.js",
+    "entrySizeBytes": 63300,
+    "jsChunks": [
+      "Page-B3emj1UB.js",
+      "BokehPass-CJSnZ29N.js",
+      "OutputPass-BatT9Phn.js",
+      "BufferGeometryUtils-DiXVpt-v.js",
+      "GTAOPass-CllSc1fu.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "classroom-DZbhOgYV.js",
+      "kit-6RJvBWdI.js",
+      "stage-BTHgC5mM.js",
+      "textures-BBGtyVdD.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [],
+    "binaryDatasets": []
+  },
+  {
+    "index": 19,
+    "slug": "immune",
+    "route": "/labs/immune",
+    "subject": "biology",
+    "name": "ImmuneLab",
+    "screenshot": "screenshots/labs/19-immune.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Humoral immunity · ImmuneLab",
+    "headings": [
+      "The body's three lines of defence",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Big screen",
+      "↺ Redo the experiment",
+      "Labels",
+      "01 Three lines of defence",
+      "02 Humoral immunity",
+      "03 Secondary response",
+      "04 Allergy",
+      "05 In-class testing",
+      "‹",
+      "01 / 05",
+      "›",
+      "Notes",
+      "01The body's three lines of defenceThree lines of defence",
+      "02How humoral immunity worksHumoral immunity",
+      "03Secondary response and vaccinesImmunological memory",
+      "04Immune disorders: allergyAllergy",
+      "05In-class testingQuiz",
+      "Intact skin",
+      "Skin wound",
+      "Massive invasion",
+      "Normal",
+      "Missing",
+      "Collapse / expand the right panel (])",
+      "Pathogen touches the skin",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 2,
+    "inputs": [
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 2,
+    "canvases": [
+      {
+        "width": 360,
+        "height": 225
+      },
+      {
+        "width": 300,
+        "height": 150
+      }
+    ],
+    "svgsCount": 3,
+    "entryBundle": "Page-C6JlhfJ9.js",
+    "entrySizeBytes": 90928,
+    "jsChunks": [
+      "Page-C6JlhfJ9.js",
+      "BokehPass-CJSnZ29N.js",
+      "OutputPass-BatT9Phn.js",
+      "BufferGeometryUtils-DiXVpt-v.js",
+      "GTAOPass-CllSc1fu.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "classroom-DZbhOgYV.js",
+      "stage-BTHgC5mM.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [],
+    "binaryDatasets": []
+  },
+  {
+    "index": 20,
+    "slug": "periodic",
+    "route": "/labs/periodic",
+    "subject": "chemistry",
+    "name": "PeriodicLab",
+    "screenshot": "screenshots/labs/20-periodic.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Periodic Table · PeriodicLab",
+    "headings": [
+      "Meet the periodic table",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Highlight alkali metals",
+      "Highlight noble gases",
+      "Close-up of gold",
+      "‹",
+      "01 / 07",
+      "›",
+      "Notes",
+      "Alkali metals 6",
+      "Alkaline earth metals 6",
+      "Transition metals 38",
+      "Other metals 12",
+      "Metalloids 6",
+      "Other nonmetals 7",
+      "Halogens 6",
+      "Noble gases 7",
+      "Lanthanides 15",
+      "Actinides 15",
+      "Categories",
+      "Trends",
+      "Temperature",
+      "Discovery",
+      "Long form",
+      "Spiral",
+      "Rings",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 3,
+    "inputs": [
+      {
+        "tag": "select",
+        "type": "",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 1,
+    "canvases": [
+      {
+        "width": 360,
+        "height": 225
+      }
+    ],
+    "svgsCount": 2,
+    "entryBundle": "Page-C-RhUBea.js",
+    "entrySizeBytes": 87937,
+    "jsChunks": [
+      "Page-C-RhUBea.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "LineSegments2-DrChBX-a.js",
+      "OutputPass-BatT9Phn.js",
+      "RoomEnvironment-B5ZGeJfJ.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [],
+    "binaryDatasets": []
+  },
+  {
+    "index": 21,
+    "slug": "gas",
+    "route": "/labs/gas",
+    "subject": "chemistry",
+    "name": "GasLab",
+    "screenshot": "screenshots/labs/21-gas.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Preparing Gases in the Lab · GasLab",
+    "headings": [
+      "Oxygen from heating potassium permanganate",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Big screen",
+      "↺ Redo the experiment",
+      "Labels",
+      "01 Potassium permanganate",
+      "02 Hydrogen peroxide",
+      "03 Carbon dioxide",
+      "04 Properties of the gases",
+      "05 In-class testing",
+      "‹",
+      "01 / 05",
+      "›",
+      "Notes",
+      "01Oxygen from heating potassium permanganateOxygen from KMnO₄",
+      "02Oxygen from decomposing hydrogen peroxideOxygen from H₂O₂",
+      "03Preparing carbon dioxideCarbon dioxide",
+      "04Properties of oxygen and carbon dioxideProperties",
+      "05In-class testingQuiz",
+      "Collapse / expand the right panel (])",
+      "Grip the test tube and watch the tube outlet",
+      "Load potassium permanganate",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 3,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 2,
+    "canvases": [
+      {
+        "width": 360,
+        "height": 225
+      },
+      {
+        "width": 300,
+        "height": 150
+      }
+    ],
+    "svgsCount": 3,
+    "entryBundle": "Page-BvFiAqZf.js",
+    "entrySizeBytes": 68503,
+    "jsChunks": [
+      "Page-BvFiAqZf.js",
+      "GTAOPass-CllSc1fu.js",
+      "OutputPass-BatT9Phn.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "classroom-DZbhOgYV.js",
+      "collector-C4eoWpge.js",
+      "common-U6N069e6.js",
+      "textures-BBGtyVdD.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [],
+    "binaryDatasets": []
+  },
+  {
+    "index": 22,
+    "slug": "analysis",
+    "route": "/labs/analysis",
+    "subject": "chemistry",
+    "name": "AnalytLab",
+    "screenshot": "screenshots/labs/22-analysis.png",
+    "scenarioAction": "Inspected & verified interactive control \"Pull to turn the lights on / off\"",
+    "errors": [],
+    "title": "Chemical Analysis Bench · AnalytLab",
+    "headings": [
+      "The burette and the pipette",
+      "Report an issue"
+    ],
+    "buttons": [
+      "Pull to turn the lights on / off",
+      "English",
+      "Big screen",
+      "Lights off",
+      "Quality first",
+      "↺ Redo the experiment",
+      "Labels",
+      "01 The burette",
+      "02 Titration",
+      "03 Titration curve",
+      "04 Error analysis",
+      "05 Cation tests",
+      "06 Anion tests",
+      "07 Flame tests",
+      "08 Unknown salt",
+      "09 In-class testing",
+      "‹",
+      "01 / 09",
+      "›",
+      "Notes",
+      "01The burette and the pipetteBurette & pipette",
+      "02Titration: finding the concentration of hydrochloric acidAcid–base titration",
+      "03Indicators and the titration curveTitration curve",
+      "04Error analysisSources of error",
+      "05Testing for cationsTesting for cations",
+      "06Testing for anionsTesting for anions",
+      "07Flame testsFlame tests",
+      "08Identify an unknown saltIdentify the unknown",
+      "09In-class testingQuiz",
+      "Collapse / expand notebook (])",
+      "Record reading",
+      "Not now",
+      "Close stopcock",
+      "Hold to swirl",
+      "Close the stopcock, fill with water, check for leaks",
+      "Fill with standard NaOH",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 5,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 1,
+    "canvases": [
+      {
+        "width": 360,
+        "height": 225
+      }
+    ],
+    "svgsCount": 3,
+    "entryBundle": "Page-f3q7fOfj.js",
+    "entrySizeBytes": 123999,
+    "jsChunks": [
+      "Page-f3q7fOfj.js",
+      "GTAOPass-CllSc1fu.js",
+      "OutputPass-BatT9Phn.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "classroom-DZbhOgYV.js",
+      "common-U6N069e6.js",
+      "textures-BBGtyVdD.js",
+      "textures-CyhX4iXQ.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [],
+    "binaryDatasets": []
+  },
+  {
+    "index": 23,
+    "slug": "mechanism",
+    "route": "/labs/mechanism",
+    "subject": "chemistry",
+    "name": "Mechanism",
+    "screenshot": "screenshots/labs/23-mechanism.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Reaction Mechanisms · Molecular Animation",
+    "headings": [
+      "MECHANISM Reaction Mechanisms · Molecular Animation",
+      "Esterification",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Previous reaction (↑)",
+      "Next reaction (↓)",
+      "View",
+      "Full screen (F)",
+      "01 Esterification",
+      "02 Base hydrolysis of an ester",
+      "03 Bromine addition to ethylene",
+      "04 Addition polymerisation of ethylene",
+      "05 Chlorination of methane",
+      "06 Catalytic oxidation of ethanol",
+      "07 Dehydration of ethanol",
+      "08 Bromination of benzene",
+      "09 Neutralisation",
+      "10 Silver chloride precipitate",
+      "11 Zinc displaces copper",
+      "12 Sodium and water",
+      "13 Combustion of methane",
+      "14 Hydrogen burning in chlorine",
+      "15 Thermite reaction",
+      "16 SN2 reaction",
+      "17 SN1 reaction",
+      "18 E2 elimination",
+      "19 Full esterification mechanism",
+      "Previous step",
+      "Next step",
+      "1×",
+      "Atom symbols",
+      "Solvent water",
+      "auto-rotate",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 3,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 2,
+    "canvases": [
+      {
+        "width": 209,
+        "height": 210
+      },
+      {
+        "width": 80,
+        "height": 27
+      }
+    ],
+    "svgsCount": 10,
+    "entryBundle": "Page-D8WmRqxZ.js",
+    "entrySizeBytes": 58735,
+    "jsChunks": [
+      "Page-D8WmRqxZ.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "OutputPass-BatT9Phn.js",
+      "studio-BYIns6W8.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [],
+    "binaryDatasets": []
+  },
+  {
+    "index": 24,
+    "slug": "vsepr",
+    "route": "/labs/vsepr",
+    "subject": "chemistry",
+    "name": "MoleCraft",
+    "screenshot": "screenshots/labs/24-vsepr.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Molecular Geometry · VSEPR",
+    "headings": [
+      "MOLECRAFT Molecular geometry · VSEPR theory",
+      "VSEPR",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Previous (←)",
+      "Next (→)",
+      "View",
+      "Full screen (F)",
+      "01 VSEPR",
+      "02 Electron vs. molecular geometry",
+      "03 Bond angles",
+      "04 Hybridization",
+      "05 Polarity",
+      "06 Expanded octets",
+      "07 Chirality",
+      "08 Library",
+      "−",
+      "+",
+      "Shake Space",
+      "AX2",
+      "AX3",
+      "AX2E",
+      "AX4",
+      "AX3E",
+      "AX2E2",
+      "AX5",
+      "AX4E",
+      "AX3E2",
+      "AX2E3",
+      "AX6",
+      "AX5E",
+      "AX4E2",
+      "AX3E3",
+      "AX2E4",
+      "AX7",
+      "Ball and stick",
+      "Space filling",
+      "Lone pairs",
+      "Bond angles",
+      "Atom labels",
+      "Bond dipoles",
+      "Electron geometry",
+      "Hybridization"
+    ],
+    "inputsCount": 2,
+    "inputs": [
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 1,
+    "canvases": [
+      {
+        "width": 209,
+        "height": 210
+      }
+    ],
+    "svgsCount": 7,
+    "entryBundle": "Page-B6HAECD1.js",
+    "entrySizeBytes": 49557,
+    "jsChunks": [
+      "Page-B6HAECD1.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "OutputPass-BatT9Phn.js",
+      "studio-BYIns6W8.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [],
+    "binaryDatasets": []
+  },
+  {
+    "index": 25,
+    "slug": "orbital",
+    "route": "/labs/orbital",
+    "subject": "chemistry",
+    "name": "OrbitalLab",
+    "screenshot": "screenshots/labs/25-orbital.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Atomic Orbitals · Electron Cloud",
+    "headings": [
+      "ORBITALLAB Atomic Orbitals · Electron Cloud",
+      "Electron cloud",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Previous (←)",
+      "Next (→)",
+      "View",
+      "Full screen (F)",
+      "01 Electron cloud",
+      "02 Orbital shapes",
+      "03 Radial distribution and nodes Radial distribution",
+      "04 Energy levels and the Aufbau principle Aufbau principle",
+      "05 Electron configuration",
+      "06 Quantum numbers",
+      "07 Library",
+      "1s",
+      "2s",
+      "2pz",
+      "pause",
+      "Record again",
+      "Electron cloud",
+      "Isosurface",
+      "Phase",
+      "Axes",
+      "Cross section",
+      "auto-rotate",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 2,
+    "inputs": [
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 4,
+    "canvases": [
+      {
+        "width": 209,
+        "height": 210
+      },
+      {
+        "width": 300,
+        "height": 150
+      },
+      {
+        "width": 50,
+        "height": 43
+      },
+      {
+        "width": 300,
+        "height": 150
+      }
+    ],
+    "svgsCount": 7,
+    "entryBundle": "Page-Z6k32NzP.js",
+    "entrySizeBytes": 52452,
+    "jsChunks": [
+      "Page-Z6k32NzP.js",
+      "BufferGeometryUtils-DiXVpt-v.js",
+      "OutputPass-BatT9Phn.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "studio-BYIns6W8.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [],
+    "binaryDatasets": []
+  },
+  {
+    "index": 26,
+    "slug": "reaction",
+    "route": "/labs/reaction",
+    "subject": "chemistry",
+    "name": "ReactionLab",
+    "screenshot": "screenshots/labs/26-reaction.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Chemical Reactions · The Micro World",
+    "headings": [
+      "REACTIONLAB Chemical Reactions · The Micro World",
+      "Effective collisions",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Previous (←)",
+      "Next (→)",
+      "View",
+      "Full screen (F)",
+      "01 Effective collisions",
+      "02 Temperature and activated molecules Temperature",
+      "03 Catalysis",
+      "04 Concentration and pressure Concentration & pressure",
+      "05 Reaching equilibrium",
+      "06 Shifting equilibrium Le Chatelier",
+      "07 Chain reaction",
+      "pause",
+      "Slow motion",
+      "Reset",
+      "Require correct orientation",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 2,
+    "inputs": [
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 2,
+    "canvases": [
+      {
+        "width": 209,
+        "height": 210
+      },
+      {
+        "width": 94,
+        "height": 43
+      }
+    ],
+    "svgsCount": 7,
+    "entryBundle": "Page-CsLARKlh.js",
+    "entrySizeBytes": 39415,
+    "jsChunks": [
+      "Page-CsLARKlh.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "OutputPass-BatT9Phn.js",
+      "studio-BYIns6W8.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [],
+    "binaryDatasets": []
+  },
+  {
+    "index": 27,
+    "slug": "geo",
+    "route": "/labs/geo",
+    "subject": "mathematics",
+    "name": "GeoSpace",
+    "screenshot": "screenshots/labs/27-geo.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Solid Geometry · GeoSpace",
+    "headings": [
+      "GEOSPACE Solid geometry",
+      "Solids",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Previous (←)",
+      "Next (→)",
+      "Paper",
+      "View",
+      "Full screen (F)",
+      "01 Solids Solids",
+      "02 Nets Nets",
+      "03 Views & oblique drawing Views & oblique drawing",
+      "04 Cross section Cross sections",
+      "05 Angles in space Angles in space",
+      "06 Vectors & coordinates Vectors & coordinates",
+      "07 Circumscribed & inscribed spheres Circumscribed & inscribed spheres",
+      "08 Regular tetrahedron Regular tetrahedron",
+      "09 In-class testing Quick check",
+      "Prism",
+      "Pyramid",
+      "Frustum",
+      "Cube",
+      "Regular tetrahedron",
+      "Cylinder",
+      "Cone",
+      "Conical frustum",
+      "Sphere",
+      "Right prism",
+      "Oblique prism",
+      "Faces",
+      "Hidden edges",
+      "Labels",
+      "auto-rotate",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 4,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 3,
+    "canvases": [
+      {
+        "width": 209,
+        "height": 210
+      },
+      {
+        "width": 209,
+        "height": 210
+      },
+      {
+        "width": 300,
+        "height": 150
+      }
+    ],
+    "svgsCount": 8,
+    "entryBundle": "Page-DixUQEXA.js",
+    "entrySizeBytes": 102289,
+    "jsChunks": [
+      "Page-DixUQEXA.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "LineSegments2-DrChBX-a.js",
+      "OutputPass-BatT9Phn.js",
+      "katex.min-C3Jei3iH.js",
+      "math-C6VgzxR8.js",
+      "studio-BYIns6W8.js",
+      "outline-aHGjHeGX.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [],
+    "binaryDatasets": []
+  },
+  {
+    "index": 28,
+    "slug": "conic",
+    "route": "/labs/conic",
+    "subject": "mathematics",
+    "name": "ConicLab",
+    "screenshot": "screenshots/labs/28-conic.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Conic Sections · ConicLab",
+    "headings": [
+      "CONICLAB Conic sections",
+      "Slicing a cone",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Previous (←)",
+      "Next (→)",
+      "Paper",
+      "View",
+      "Full screen (F)",
+      "01 Slicing a cone Conic sections",
+      "02 Dandelin spheres Dandelin spheres",
+      "03 Ellipse Ellipse",
+      "04 Hyperbola Hyperbola",
+      "05 Parabola Parabola",
+      "06 Eccentricity Eccentricity",
+      "07 Reflective property Reflective property",
+      "08 Lines and conics Lines and conics",
+      "Circle",
+      "Ellipse",
+      "Parabola",
+      "Hyperbola",
+      "Through apex",
+      "Faces",
+      "Hidden lines",
+      "Labels",
+      "auto-rotate",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 5,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 3,
+    "canvases": [
+      {
+        "width": 209,
+        "height": 210
+      },
+      {
+        "width": 209,
+        "height": 210
+      },
+      {
+        "width": 300,
+        "height": 150
+      }
+    ],
+    "svgsCount": 8,
+    "entryBundle": "Page-DvRvYYIn.js",
+    "entrySizeBytes": 39231,
+    "jsChunks": [
+      "Page-DvRvYYIn.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "LineSegments2-DrChBX-a.js",
+      "OutputPass-BatT9Phn.js",
+      "math-C6VgzxR8.js",
+      "studio-BYIns6W8.js",
+      "outline-aHGjHeGX.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [],
+    "binaryDatasets": []
+  },
+  {
+    "index": 29,
+    "slug": "func",
+    "route": "/labs/func",
+    "subject": "mathematics",
+    "name": "FuncLab",
+    "screenshot": "screenshots/labs/29-func.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Function Graphs · FuncLab",
+    "headings": [
+      "FUNCLAB Function graphs",
+      "Transformations",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Previous (←)",
+      "Next (→)",
+      "Paper",
+      "View",
+      "Full screen (F)",
+      "01 Transformations Transformations",
+      "02 Exponentials & logarithms Exponentials & logarithms",
+      "03 The unit circle The unit circle",
+      "04 Sinusoids y = A sin(ωx + φ)",
+      "05 Secant to tangent Secant to tangent",
+      "06 Monotonicity & extrema Monotonicity & extrema",
+      "07 Bisection method Bisection method",
+      "08 Riemann sums Riemann sums",
+      "y = x²",
+      "y = x³",
+      "y = √x",
+      "y = |x|",
+      "y = 1/x",
+      "y = 2ˣ",
+      "y = log₂x",
+      "y = sin x",
+      "None",
+      "y = −f(x)",
+      "y = f(−x)",
+      "y = |f(x)|",
+      "y = f(|x|)",
+      "Reset to base function",
+      "Labels",
+      "Guides",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 6,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 1,
+    "canvases": [
+      {
+        "width": 209,
+        "height": 210
+      }
+    ],
+    "svgsCount": 8,
+    "entryBundle": "Page-CdYRAv98.js",
+    "entrySizeBytes": 33085,
+    "jsChunks": [
+      "Page-CdYRAv98.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "LineSegments2-DrChBX-a.js",
+      "OutputPass-BatT9Phn.js",
+      "math-C6VgzxR8.js",
+      "studio-BYIns6W8.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [],
+    "binaryDatasets": []
+  },
+  {
+    "index": 30,
+    "slug": "construct",
+    "route": "/labs/construct",
+    "subject": "mathematics",
+    "name": "ConstructLab",
+    "screenshot": "screenshots/labs/30-construct.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Compass & Straightedge · ConstructLab",
+    "headings": [
+      "CONSTRUCTLAB Constructions & congruence",
+      "Construction puzzles",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Previous (←)",
+      "Next (→)",
+      "Paper",
+      "View",
+      "Full screen (F)",
+      "01 Construction puzzles Compass & straightedge",
+      "02 Replay Step-by-step replay",
+      "03 Congruence test Congruent triangles",
+      "04 Similarity & homothety Similarity & homothety",
+      "Compass",
+      "Ruler",
+      "Undo",
+      "Start over",
+      "hint",
+      "Solution",
+      "1 Equilateral triangle ☆☆☆",
+      "2 Perpendicular bisector ☆☆☆",
+      "3 Midpoint ☆☆☆",
+      "4 Angle bisector ☆☆☆",
+      "5 Perpendicular at a point on a line ☆☆☆",
+      "6 Perpendicular from an outside point ☆☆☆",
+      "7 Parallel line ☆☆☆",
+      "8 Hexagon in a circle ☆☆☆",
+      "9 Square ☆☆☆",
+      "10 Find the centre ☆☆☆",
+      "11 Golden point ☆☆☆",
+      "12 30° angle ☆☆☆",
+      "Free play",
+      "Labels",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 2,
+    "inputs": [
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 1,
+    "canvases": [
+      {
+        "width": 209,
+        "height": 210
+      }
+    ],
+    "svgsCount": 10,
+    "entryBundle": "Page-CenNgypX.js",
+    "entrySizeBytes": 31222,
+    "jsChunks": [
+      "Page-CenNgypX.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "LineSegments2-DrChBX-a.js",
+      "OutputPass-BatT9Phn.js",
+      "confetti-D_DoZ5bY.js",
+      "math-C6VgzxR8.js",
+      "studio-BYIns6W8.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [],
+    "binaryDatasets": []
+  },
+  {
+    "index": 31,
+    "slug": "pythagoras",
+    "route": "/labs/pythagoras",
+    "subject": "mathematics",
+    "name": "PythagoLab",
+    "screenshot": "screenshots/labs/31-pythagoras.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Pythagorean Theorem · PythagoLab",
+    "headings": [
+      "PYTHAGOLAB Pythagorean theorem",
+      "Puzzle",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Previous (←)",
+      "Next (→)",
+      "Paper",
+      "View",
+      "Full screen (F)",
+      "01 Puzzle Perigal's puzzle",
+      "02 Out-in complement Chinese dissection",
+      "03 Euclid's proof Euclid I.47",
+      "04 More proofs More proofs",
+      "05 Pouring water Water proof",
+      "06 Pythagorean triples Pythagorean triples",
+      "hint",
+      "Start over",
+      "automatic demonstration",
+      "3 : 4",
+      "2 : 3",
+      "1 : 2",
+      "5 : 12",
+      "Labels",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 2,
+    "inputs": [
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 1,
+    "canvases": [
+      {
+        "width": 209,
+        "height": 210
+      }
+    ],
+    "svgsCount": 8,
+    "entryBundle": "Page-D029-tq0.js",
+    "entrySizeBytes": 28980,
+    "jsChunks": [
+      "Page-D029-tq0.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "LineSegments2-DrChBX-a.js",
+      "OutputPass-BatT9Phn.js",
+      "confetti-D_DoZ5bY.js",
+      "math-C6VgzxR8.js",
+      "studio-BYIns6W8.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [],
+    "binaryDatasets": []
+  },
+  {
+    "index": 32,
+    "slug": "wonder",
+    "route": "/labs/wonder",
+    "subject": "mathematics",
+    "name": "WonderLab",
+    "screenshot": "screenshots/labs/32-wonder.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Math Wonders · WonderLab",
+    "headings": [
+      "WONDERLAB Math wonders",
+      "Sierpiński triangle",
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Previous (←)",
+      "Next (→)",
+      "Paper",
+      "View",
+      "Full screen (F)",
+      "01 Sierpiński triangle Sierpiński triangle",
+      "02 Koch snowflake Koch snowflake",
+      "03 Fractal tree Fractal tree",
+      "04 Möbius strip Möbius strip",
+      "05 Golden ratio The golden ratio",
+      "06 Sunflower seeds Phyllotaxis",
+      "pause",
+      "Slow-motion restart",
+      "Chaos game",
+      "Recursive",
+      "Triangle",
+      "Square",
+      "Pentagon",
+      "Labels",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 3,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 3,
+    "canvases": [
+      {
+        "width": 209,
+        "height": 210
+      },
+      {
+        "width": 0,
+        "height": 0
+      },
+      {
+        "width": 209,
+        "height": 210
+      }
+    ],
+    "svgsCount": 8,
+    "entryBundle": "Page-DPt5YFcU.js",
+    "entrySizeBytes": 31535,
+    "jsChunks": [
+      "Page-DPt5YFcU.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "LineSegments2-DrChBX-a.js",
+      "OutputPass-BatT9Phn.js",
+      "confetti-D_DoZ5bY.js",
+      "math-C6VgzxR8.js",
+      "studio-BYIns6W8.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [],
+    "binaryDatasets": []
+  },
+  {
+    "index": 33,
+    "slug": "war",
+    "route": "/labs/war",
+    "subject": "history",
+    "name": "WarTable",
+    "screenshot": "screenshots/labs/33-war.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Famous Battles Sand Table · WarTable",
+    "headings": [
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Battle of Changping",
+      "Previous battle ([)",
+      "Next battle (])",
+      "01Battle of Changping260 BC · Qin vs Zhao",
+      "02Battle of Julu207 BC · Chu vs Qin",
+      "03Battle of Guandu200 · Cao Cao vs Yuan Shao",
+      "04Battle of Red Cliffs208 · Sun–Liu alliance vs Cao Cao",
+      "05Battle of the Fei River383 · Eastern Jin vs Former Qin",
+      "06Battle of Thermopylae480 BC · Greek allies vs Persia",
+      "07Battle of Gaugamela331 BC · Macedon vs Persia",
+      "08Battle of Cannae216 BC · Carthage vs Rome",
+      "09Battle of Hastings1066 · Normans vs English",
+      "Battle details",
+      "Previous stage (,)",
+      "Pause auto play (Space)",
+      "Next stage (.)",
+      "0.5×",
+      "1×",
+      "2×",
+      "Collapse / expand",
+      "Place names L",
+      "Troop arrows",
+      "Reset view R",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 3,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 1,
+    "canvases": [
+      {
+        "width": 360,
+        "height": 225
+      }
+    ],
+    "svgsCount": 12,
+    "entryBundle": "Page-mUWqObpt.js",
+    "entrySizeBytes": 197928,
+    "jsChunks": [
+      "Page-mUWqObpt.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "OutputPass-BatT9Phn.js",
+      "controls-plM8A_Te.js",
+      "mercator-pWFOIJMN.js",
+      "subtitles-Bad98azp.js",
+      "land-50m-fTrrQOwI.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [
+      "cannae-UFDNryop.webp",
+      "cannae-hd-C2UpOkrX.webp",
+      "changping-BNRLRiAe.webp",
+      "changping-hd-BpOpuRjd.webp",
+      "chibi-CzGKMPri.webp",
+      "chibi-hd-CV7ddCru.webp",
+      "feishui-6q7rVn73.webp",
+      "feishui-hd-CEltdgaR.webp",
+      "gaugamela-DqRrAaNg.webp",
+      "gaugamela-hd-C-zSmslO.webp",
+      "guandu-BxVnTMi1.webp",
+      "guandu-hd-BL6FQj9b.webp",
+      "hastings-YYqA3bjx.webp",
+      "hastings-hd-iThsPX1b.webp",
+      "julu-DqpKW1Hv.webp",
+      "julu-hd-DNO2pHQL.webp",
+      "thermopylae-D8-bgPkz.webp",
+      "thermopylae-hd-CBRHbKid.webp"
+    ],
+    "binaryDatasets": []
+  },
+  {
+    "index": 34,
+    "slug": "atlas",
+    "route": "/labs/atlas",
+    "subject": "history",
+    "name": "HistoryAtlas",
+    "screenshot": "screenshots/labs/34-atlas.png",
+    "scenarioAction": "Inspected & verified interactive control \"English\"",
+    "errors": [],
+    "title": "Changing Territories · HistoryAtlas",
+    "headings": [
+      "Report an issue"
+    ],
+    "buttons": [
+      "English",
+      "Choose a period",
+      "Previous period (←)",
+      "Next period (→)",
+      "01Qin territory210 BC",
+      "02Western Han territory60 BC",
+      "03Eastern Han territoryAD 100",
+      "04The Three KingdomsAD 262",
+      "05Western Jin reunificationAD 280",
+      "06Eastern Jin and the Sixteen KingdomsAD 376",
+      "07Northern and Southern DynastiesAD 497",
+      "08Sui territoryAD 610",
+      "09Early Tang territoryAD 669",
+      "10Late Tang situationAD 820",
+      "11Five Dynasties and Ten KingdomsAD 943",
+      "12Northern Song, Liao and Western XiaAD 1111",
+      "13Southern Song, Jin and Western XiaAD 1142",
+      "14Yuan territoryAD 1330",
+      "15Ming territoryAD 1433",
+      "16Qing territoryAD 1820",
+      "Period details",
+      "Skip Esc",
+      "Play (space)",
+      "0.5×",
+      "1×",
+      "2×",
+      "Collapse / expand",
+      "State names L",
+      "Capital",
+      "The Great Wall",
+      "Rivers & lakes",
+      "Key events",
+      "Reset view R",
+      "Report an issue",
+      "×",
+      "Submit feedback"
+    ],
+    "inputsCount": 3,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "range",
+        "name": ""
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "name": "category"
+      },
+      {
+        "tag": "input",
+        "type": "",
+        "name": "contact"
+      }
+    ],
+    "canvasesCount": 1,
+    "canvases": [
+      {
+        "width": 360,
+        "height": 225
+      }
+    ],
+    "svgsCount": 14,
+    "entryBundle": "Page-D45oeFyS.js",
+    "entrySizeBytes": 368912,
+    "jsChunks": [
+      "Page-D45oeFyS.js",
+      "LanguageSwitcher-DL1A1gCa.js",
+      "OutputPass-BatT9Phn.js",
+      "controls-plM8A_Te.js",
+      "field.worker-DHOaPODl.js",
+      "subtitles-Bad98azp.js"
+    ],
+    "cssChunks": [],
+    "modelsGlb": [],
+    "textures": [
+      "dem-B-4xuj-v.webp"
+    ],
+    "binaryDatasets": []
+  }
+]

@@ -1,0 +1,146 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+enum UserRole {
+  STUDENT
+  INSTRUCTOR
+  ADMIN
+}
+
+enum UserStatus {
+  ACTIVE
+  REVOKED
+}
+
+enum InvitationCodeStatus {
+  PENDING
+  ACCEPTED
+  REVOKED
+  EXPIRED
+}
+
+model User {
+  id                  String           @id @default(cuid())
+  email               String           @unique
+  name                String
+  passwordHash        String
+  role                UserRole         @default(STUDENT)
+  status              UserStatus       @default(ACTIVE)
+  sessionVersion      Int              @default(1)
+  revokedAt           DateTime?
+  revokedReason       String?
+  lastLoginAt         DateTime?
+  createdAt           DateTime         @default(now())
+  updatedAt           DateTime         @updatedAt
+
+  createdInviteCodes  InvitationCode[] @relation("CreatedInviteCodes")
+  acceptedInviteCodes InvitationCode[] @relation("AcceptedInviteCodes")
+  actorAuditLogs      AuditLog[]       @relation("ActorAuditLogs")
+  targetAuditLogs     AuditLog[]       @relation("TargetAuditLogs")
+  labNotes            LabNote[]
+  feedbackItems       FeedbackItem[]
+
+  @@index([role, status])
+}
+
+model InvitationCode {
+  id               String               @id @default(cuid())
+  code             String               @unique
+  tokenHash        String               @unique
+  email            String?
+  note             String?
+  role             UserRole             @default(STUDENT)
+  status           InvitationCodeStatus @default(PENDING)
+  maxUses          Int                  @default(1)
+  usedCount        Int                  @default(0)
+  expiresAt        DateTime
+  acceptedAt       DateTime?
+  revokedAt        DateTime?
+  createdAt        DateTime             @default(now())
+  updatedAt        DateTime             @updatedAt
+
+  createdByUserId  String
+  createdByUser    User                 @relation("CreatedInviteCodes", fields: [createdByUserId], references: [id], onDelete: Cascade)
+  acceptedByUserId String?
+  acceptedByUser   User?                @relation("AcceptedInviteCodes", fields: [acceptedByUserId], references: [id], onDelete: SetNull)
+  auditLogs        AuditLog[]
+
+  @@index([status, expiresAt])
+  @@index([email])
+}
+
+model AuditLog {
+  id               String          @id @default(cuid())
+  action           String
+  summary          String
+  ipAddress        String?
+  userAgent        String?
+  metadataJson     String?
+  actorUserId      String?
+  actorUser        User?           @relation("ActorAuditLogs", fields: [actorUserId], references: [id], onDelete: SetNull)
+  targetUserId     String?
+  targetUser       User?           @relation("TargetAuditLogs", fields: [targetUserId], references: [id], onDelete: SetNull)
+  invitationCodeId String?
+  invitationCode   InvitationCode? @relation(fields: [invitationCodeId], references: [id], onDelete: SetNull)
+  createdAt        DateTime        @default(now())
+
+  @@index([action, createdAt])
+  @@index([actorUserId, createdAt])
+  @@index([targetUserId, createdAt])
+}
+
+model AnalyticsEvent {
+  id        String   @id @default(cuid())
+  eventId   String?
+  visitorId String
+  path      String
+  referrer  String?
+  device    String   @default("desktop")
+  language  String   @default("zh-CN")
+  locale    String   @default("zh-CN")
+  ipAddress String   @default("127.0.0.1")
+  country   String   @default("CN")
+  region    String   @default("Beijing")
+  city      String   @default("Beijing")
+  isp       String   @default("China Telecom")
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+  @@index([path, createdAt])
+  @@index([visitorId])
+}
+
+model FeedbackItem {
+  id        Int      @id @default(autoincrement())
+  category  String   @default("suggestion")
+  message   String
+  contact   String?
+  path      String   @default("/")
+  locale    String   @default("zh-CN")
+  userId    String?
+  user      User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+}
+
+model LabNote {
+  id            String   @id @default(cuid())
+  userId        String
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  labSlug       String
+  title         String
+  content       String
+  scenarioJson  String   @default("{}")
+  isBookmarked  Boolean  @default(true)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  @@index([userId, labSlug])
+  @@index([userId, updatedAt])
+}
