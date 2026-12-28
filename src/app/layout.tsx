@@ -31,6 +31,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           }}
         />
         {/* End Google Tag Manager */}
+        {/* Google AdSense */}
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3402082086085517"
+          crossOrigin="anonymous"
+        />
+        {/* End Google AdSense */}
       </head>
       <body suppressHydrationWarning>
         {/* Google Tag Manager (noscript) */}
